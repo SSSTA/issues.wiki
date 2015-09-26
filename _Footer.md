@@ -1,0 +1,1 @@
+&copy; SSSTA 2015
